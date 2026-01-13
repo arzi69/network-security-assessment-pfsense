@@ -1,4 +1,4 @@
-# README - 92MQ Assessment ZIP Evidence
+# README - Network Security Assessment ZIP Evidence
 
 This ZIP file contains all technical evidence used for the cybersecurity assessment of **92 Medical Quality**.  
 It supports Tasks 1–5 of the assessment and aligns directly with the written report.
@@ -123,3 +123,4 @@ nmap -A 192.168.56.104
 ---
 
 **END OF README**
+
