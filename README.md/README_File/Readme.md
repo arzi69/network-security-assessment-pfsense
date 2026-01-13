@@ -118,9 +118,10 @@ nmap -A 192.168.56.104
 - VM disk images are not included due to file size limits
 - All testing was conducted in an isolated, authorised lab
 - No live systems or real data were accessed
-- The ZIP contains all required evidence to verify assessment outcomes
+- The Evidence ZIP contains all required evidence to verify assessment outcomes
 
 ---
 
 **END OF README**
+
 
